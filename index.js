@@ -4,7 +4,7 @@ const server = jsonServer.create();
 
 const middlware = jsonServer.defaults();
 
-const route = jsonServer.router("db,json");
+const route = jsonServer.router("db.json");
 
 server.use(middlware);
 server.use(route);
