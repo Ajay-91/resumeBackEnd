@@ -1,0 +1,23 @@
+{
+  "name": "resumebackend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ajay-91/resumeBackEnd.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ajay-91/resumeBackEnd/issues"
+  },
+  "homepage": "https://github.com/Ajay-91/resumeBackEnd#readme",
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
