@@ -1,0 +1,29 @@
+{
+  "back": [
+    {
+      "id": "60e7",
+      "fullName": "Ajay",
+      "jobTitle": "junior dev",
+      "location": "kochi",
+      "email": "ajay0m911@gmail.com",
+      "phoneNumber": "99999999",
+      "gitLink": "git",
+      "linkedIn": "linkedin",
+      "portfolioLink": "port",
+      "courseName": "BCA",
+      "collegeName": "MCAS",
+      "university": "MGU",
+      "yop": "2025",
+      "jobOrIntership": "Front end dev",
+      "companyName": "umo",
+      "companyLocation": "kochi",
+      "duration": "6m",
+      "skills": [
+        "React",
+        "NodeJs",
+        "Git"
+      ],
+      "summary": "helllo"
+    }
+  ]
+}
